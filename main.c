@@ -2,6 +2,8 @@
 
 int main(void)
 {
-    printf("This is the start of my C journey");
-    return 0;
+
+    int x = 0;
+    printf("%i",x);
+
 }
