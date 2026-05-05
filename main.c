@@ -7,7 +7,7 @@ int main(void)
     int Int[] = {1,2,3,4,5};
 
     for (int i = 0; i < 5; i++){
-        printf("%i" , Int[i]);
+        printf("%i\n" , c[i]);
     }
 
 }
