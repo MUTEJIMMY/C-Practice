@@ -22,5 +22,7 @@ int main(void)
 
     int z = sum(x,y);
 
+    printf("I have added your two numbers x = %i, and y = %i. The sum is z = %i.", x, y, z);
+
 }
 
