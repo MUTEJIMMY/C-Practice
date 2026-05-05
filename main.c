@@ -1,4 +1,9 @@
 #include <stdio.h>
+//this will be a string comparison tool that i will build using my own length checker. it will return 1 for true 0 for false
+static int lengthCompare(char s1[], char s2[])
+{
+
+}
 
 static int length(char s[])
 {
