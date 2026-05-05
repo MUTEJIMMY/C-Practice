@@ -3,7 +3,10 @@
 int main(void)
 {
 
-    int x = 0;
-    printf("%i",x);
+    char c[] = "Hello";
+
+    int i[] = {1,2,3,4,5};
+
+    printf("%i" , i);
 
 }
