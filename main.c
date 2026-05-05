@@ -1,10 +1,4 @@
 #include <stdio.h>
-//this will be a string comparison tool that i will build using my own length checker. it will return 1 for true 0 for false
-static int lengthCompare(char s1[], char s2[])
-{
-    return 1;
-}
-
 static int length(char s[])
 {
     int answer = 0;
@@ -17,6 +11,28 @@ static int length(char s[])
     return answer;
 }
 
+
+//this will be a string comparison tool that i will build using my own length checker. it will return 1 for true 0 for false
+static int lengthCompare(char s1[], char s2[])
+{
+    int answer = 0;
+    int s1len = length(s1);
+    int s2len = length(s2);
+
+    if (s1len != s2len)
+    {
+        return 0;
+    }else
+    {
+        return 1;
+    }
+
+
+
+}
+
+
+
 int main(void)
 {
     char c1[] = "";
@@ -26,13 +42,13 @@ int main(void)
 
     scanf("%s", c1);
 
-    printf("Here is the string 1 you have inputted: %s\n", c1);
+    //printf("Here is the string 1 you have inputted: %s\n", c1);
 
     printf("Please input a valid string 2: ");
 
     scanf("%s" , c2);
 
-    printf("Here is the string 2 you have inputted: %s\n" , c2);
+    //printf("Here is the string 2 you have inputted: %s\n" , c2);
 
     int checker = lengthCompare(c1,c2);
 
@@ -46,7 +62,7 @@ int main(void)
     }
     else
     {
-        printf("Erorr.");
+        printf("Error.");
     }
 
 
