@@ -23,7 +23,12 @@ int main(void)
 
     printf("Here is the string 1 you have inputted: %s\n", c1);
 
-    print
+    printf("Please input a valid string 2: ");
+
+    scanf("%s" , c2);
+
+    printf("Here is the string 2 you have inputted: %s\n" , c2);
+
 
     //int len = length(c);
 
