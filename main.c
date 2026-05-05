@@ -14,11 +14,15 @@ static int length(char s[])
 
 int main(void)
 {
-    char c[] = "jkladfsjkldsfajkhadsfhjadsfjahskjkadhsf";
+    char c[] = "";
 
-    int len = length(c);
+    scanf("%s\n", c);
 
-    printf("Here is the length of your char array: %i ", len);
+    print
+
+    //int len = length(c);
+
+    //printf("Here is the length of your char array: %i ", len);
 
     return 0;
 }
