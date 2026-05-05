@@ -14,9 +14,14 @@ static int length(char s[])
 
 int main(void)
 {
-    char c[] = "";
+    char c1[] = "";
+    char c2[] = "";
 
-    scanf("%s\n", c);
+    printf("Please input a valid string 1: ");
+
+    scanf("%s", c1);
+
+    printf("Here is the string 1 you have inputted: %s\n", c1);
 
     print
 
