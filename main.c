@@ -46,7 +46,7 @@ int main(void)
     }
     else
     {
-        printf("The two strings you have entered are the same.");
+        printf("Erorr.");
     }
 
 
