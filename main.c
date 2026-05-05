@@ -1,5 +1,10 @@
 #include <stdio.h>
 
+static int sum(int a, int b)
+{
+    return a+b;
+}
+
 int main(void)
 {
     char c[] = "Hello";
@@ -19,7 +24,3 @@ int main(void)
 
 }
 
-static int sum(int a, int b)
-{
-    return a+b;
-}
