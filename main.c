@@ -38,14 +38,9 @@ static int lengthCompare(char s1[], char s2[])
 
 int main(void)
 {
-    /*
-    char c[] = "hey";
-    int check = length(c);
-    printf("Here is a check: %i\n", check);
-    */
+
     char c1[] = "";
     char c2[] = "";
-    char c3[] = "";
 
     printf("Please input a valid string 1: ");
 
@@ -59,13 +54,7 @@ int main(void)
 
     printf("Here is the string 2 you have inputted: %s\n" , c2);
 
-    printf("Please input a valid string 3: ");
-
-    scanf("%s", c3);
-
-    printf("Here is the string 3 you have inputted: %s\n", c3);
-
-    printf("Here is the string 1: %s. Here is string 2: %s. Here is string 3: %s. \n", c1, c2, c3);
+    printf("Here is string 1: %s. \nHere is string 2: %s.\n", c1, c2);
 
     int checker = lengthCompare(c1,c2);
 
