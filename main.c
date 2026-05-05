@@ -1,28 +1,20 @@
 #include <stdio.h>
 
-static int sum(int a, int b)
+static int length(char s[])
 {
-    return a+b;
+    int answer = 0;
+
+    return answer;
 }
 
 int main(void)
 {
     char c[] = "Hello";
 
-    int Int[] = {1,2,3,4,5};
-    int count = 0;
+    int len = length(c);
 
-    for (int i = 0; i < 6; i++){
-        count += printf("%c\n" , c[i]);
-    }
-    printf("%i\n" , count);
+    printf("Here is the length of your char array: %i ", len);
 
-    int x = 5;
-    int y = 6;
-
-    int z = sum(x,y);
-
-    printf("I have added your two numbers x = %i, and y = %i. The sum is z = %i.", x, y, z);
-
+    return 0;
 }
 
