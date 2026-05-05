@@ -48,8 +48,8 @@ int main(void)
     int check = length(c);
     printf("Here is a check: %i\n", check);
     */
-    char c1[] = "";
-    char c2[] = "";
+    char c1[10] = "";
+    char c2[10] = "";
 
     printf("Please input a valid string 1: ");
 
