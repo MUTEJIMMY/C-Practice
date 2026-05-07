@@ -40,7 +40,7 @@ int main(void)
 {
 
     char c1[] = "";
-    char c2[] = "";
+
 
     printf("Please input a valid string 1: ");
 
@@ -49,6 +49,8 @@ int main(void)
     printf("Here is the string 1 you have inputted: %s\n", c1);
 
     printf("Please input a valid string 2: ");
+
+    char c2[] = "";
 
     scanf("%s" , c2);
 
